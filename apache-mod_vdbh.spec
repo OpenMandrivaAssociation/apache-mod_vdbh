@@ -6,7 +6,7 @@
 Summary:	A Virtual Database Hosting DSO module for the apache web server
 Name:		apache-%{mod_name}
 Version:	1.0.3
-Release:	23
+Release:	24
 Group:		System/Servers
 License:	GPL
 URL:		https://www.synthemesc.com/mod_vdbh/
